@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Large Datasets & Pretrained Base Weights
+datasetV2/
+synthetic_dataset/
+card_only_dataset/
+makedat/
+weights/
+yolo26s.pt
+*.tmp
+
+# Training Outputs (keep runs/card_only/weights/best.pt and summary plots)
+runs/**/train_batch*.jpg
+runs/**/val_batch*.jpg
+runs/**/weights/last.pt
+runs/**/weights/epoch*.pt
+
+# Android / Gradle (PokeScan)
+PokeScan/.gradle/
+PokeScan/.idea/
+PokeScan/local.properties
+PokeScan/app/build/
+PokeScan/build/
+*.iml
+*.apk
+*.aab
